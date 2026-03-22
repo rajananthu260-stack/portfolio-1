@@ -1,4 +1,4 @@
-import { ScrollyCanvas } from '@/components/ScrollyCanvas';
+import { VideoCanvas } from '@/components/VideoCanvas';
 import { Projects } from '@/components/Projects';
 import { Skills } from '@/components/Skills';
 import { Education } from '@/components/Education';
@@ -6,7 +6,7 @@ import { Education } from '@/components/Education';
 export default function Home() {
   return (
     <main className="bg-[#121212] min-h-screen selection:bg-white/30 selection:text-white">
-      <ScrollyCanvas />
+      <VideoCanvas />
       <Skills />
       <Projects />
       <Education />
